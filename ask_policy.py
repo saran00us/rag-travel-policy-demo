@@ -1,4 +1,4 @@
-"""Simple command-line RAG demo using Responses API + File Search."""
+"""Simple command-line RAG demo using Responses API + File Search - Setup by Saran Shanmugam."""
 import os
 from openai import OpenAI
 
