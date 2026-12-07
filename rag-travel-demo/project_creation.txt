@@ -1,0 +1,7 @@
+mkdir rag-travel-demo
+cd rag-travel-demo
+
+python3 -m venv venv
+source venv/bin/activate
+
+pip install --upgrade openai
